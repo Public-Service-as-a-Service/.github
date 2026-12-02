@@ -8,13 +8,13 @@ Investing the possibility to package open source solutions for public service us
 What you need to get going.
 
 ## Requirements
-Open JDK 21.x.x
+Open JDK LTS
 
-Maven (latest version)
+Maven LTS
 
-GIT (latest version)
+GIT LTS
 
-Docker environment (latest version)
+Docker environment LTS
 
 ## Contribution guidelines
 Create a PR and hope it gets accepted.
